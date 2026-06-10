@@ -29,3 +29,6 @@ live everywhere. The performer on screen is a small blue cyber-fairy. Long
 story. My daughters are involved.
 
 If any of this sounds useful, the songs live here: https://www.youtube.com/channel/UCqZyhikF9IE9rVGx2jsuVJA
+---
+
+*Also in this repo: [skillito](SKILLITO.md) — what we call a one-file agent skill, with a real example from the pipeline.*
